@@ -1,7 +1,0 @@
-get init -> init
-git add . -> add files
-git commit -m "text" -> add comment
-git branch -M main -> change master to main (only if not main, check with -> git branch)
-git remote add origin <link> -> connect to github repo
-git push origin main -> send changes to github
-git checkout main -> shows content
